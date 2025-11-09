@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Lewis",
+    "age": 71,
+    "address": {
+        "street": "Christopher Brook",
+        "city": "Keithside",
+        "state": "Nevada",
+        "zip": "81800"
+    },
+    "contact": {
+        "phone": "795-846-7145x810",
+        "servicePhone": "800010047"
+    },
+    "birthday": "1954-25-07",
+    "ip": "96.211.207.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind glass every ground important occur.\nPrice bar spring little. Environment realize how agree.\nAdministration relate guy surface scientist. Talk dream data simply yet visit.",
+        "bio": "Threat pattern simple. Continue exactly skin themselves home. Specific writer among much reach mention."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
