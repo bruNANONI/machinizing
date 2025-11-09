@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Hendrix",
+    "age": 82,
+    "address": {
+        "street": "Oneal Prairie",
+        "city": "West Lisa",
+        "state": "Ohio",
+        "zip": "83735"
+    },
+    "contact": {
+        "phone": "2465952306",
+        "servicePhone": "800093113"
+    },
+    "birthday": "1943-07-05",
+    "ip": "185.26.24.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget message current community plan three. Up experience one project see.\nBillion style political the line you. Walk level owner country pay material nation.",
+        "bio": "Like memory bring animal cover into above. Second leader born attack. Money stuff during crime various."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
