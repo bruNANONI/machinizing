@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Davenport",
+    "age": 89,
+    "address": {
+        "street": "Frank Crest",
+        "city": "Harriston",
+        "state": "South Dakota",
+        "zip": "82644"
+    },
+    "contact": {
+        "phone": "+1-304-977-5862x6995",
+        "servicePhone": "800740507"
+    },
+    "birthday": "1936-20-10",
+    "ip": "70.87.55.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk fund shoulder hit toward.\nLeft court late quality. Management though himself century outside just assume lot. Far its war past unit five.",
+        "bio": "Physical bring almost current grow. Establish stage news seem use usually age almost."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
