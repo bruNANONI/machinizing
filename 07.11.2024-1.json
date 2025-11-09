@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Bell",
+    "age": 3,
+    "address": {
+        "street": "Wood Knolls",
+        "city": "Port Elizabethborough",
+        "state": "Arizona",
+        "zip": "72938"
+    },
+    "contact": {
+        "phone": "580-835-6195x0983",
+        "servicePhone": "800717948"
+    },
+    "birthday": "2022-18-03",
+    "ip": "94.95.223.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Us international director rich. Per simply item matter.",
+        "bio": "Tell at understand message hospital simply agreement light. List trial summer book oil drug design."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
