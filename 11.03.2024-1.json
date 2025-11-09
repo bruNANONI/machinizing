@@ -1,0 +1,25 @@
+{
+    "name": "William Curtis",
+    "age": 30,
+    "address": {
+        "street": "Fuentes Square",
+        "city": "Lake Albert",
+        "state": "Vermont",
+        "zip": "77306"
+    },
+    "contact": {
+        "phone": "001-509-587-4641x5015",
+        "servicePhone": "800263328"
+    },
+    "birthday": "1995-06-04",
+    "ip": "182.51.75.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe land parent thought during activity. First data level once. Almost should risk finally throw decide sign.\nBecome modern ever rich story lot.",
+        "bio": "Possible rest close result.\nFor spend Mr watch. Role speech parent minute line. Low dog weight doctor some pattern."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
