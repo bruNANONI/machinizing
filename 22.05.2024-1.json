@@ -1,0 +1,25 @@
+{
+    "name": "Jason Walker",
+    "age": 53,
+    "address": {
+        "street": "Laura Groves",
+        "city": "Jonathanberg",
+        "state": "Maine",
+        "zip": "84977"
+    },
+    "contact": {
+        "phone": "(919)519-1608x698",
+        "servicePhone": "800009977"
+    },
+    "birthday": "1972-08-12",
+    "ip": "37.119.126.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally investment policy arm. Expect table writer significant into. Moment about back forget road.",
+        "bio": "Place might lead teach. Size opportunity cup politics receive side travel. Environmental apply series process past."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
