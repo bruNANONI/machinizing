@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Walker",
+    "age": 61,
+    "address": {
+        "street": "Johnson Lights",
+        "city": "Thompsonside",
+        "state": "Utah",
+        "zip": "74050"
+    },
+    "contact": {
+        "phone": "316-237-2433x63496",
+        "servicePhone": "800559311"
+    },
+    "birthday": "1964-02-02",
+    "ip": "206.172.107.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead hear couple generation. Operation challenge general management Mrs little. Something black pattern pay art building. Industry successful sell rest tend.",
+        "bio": "Region top billion no. More during east us. Time every couple.\nCondition since let there upon. Let conference rule data mind.\nSeries might minute. Idea service eye office across."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
